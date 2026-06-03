@@ -1,0 +1,46 @@
+#2026 06 01 08:42:40.898#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:11.557271] Updated app with guid ab91b295-9dd6-405b-87ab-97caf86dfcef ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 01 08:42:40.898#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:11.665108] Updating process: "web" (STDOUT, API)#
+#2026 06 01 08:42:40.898#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:31.588672] Stopping app with guid ab91b295-9dd6-405b-87ab-97caf86dfcef (STDOUT, API)#
+#2026 06 01 08:42:40.898#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:31.613548] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance f01ac9ed-921e-4e55-7b31-0a54 (STDOUT, CELL)#
+#2026 06 01 08:42:40.898#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:31.871450] Starting app with guid ab91b295-9dd6-405b-87ab-97caf86dfcef (STDOUT, API)#
+#2026 06 01 08:42:40.898#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:32.084362] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance 5fdaef96-f1f1-407b-4474-0d6c (STDOUT, CELL)#
+#2026 06 01 08:42:40.898#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:34.090302] Security group rules were updated (STDOUT, CELL)#
+#2026 06 01 08:42:40.898#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:34.190176] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance 5fdaef96-f1f1-407b-4474-0d6c (STDOUT, CELL)#
+#2026 06 01 08:42:40.898#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:34.546542] Downloading droplet... (STDOUT, CELL)#
+#2026 06 01 08:42:40.898#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:40.017709] Downloaded droplet (58.8M) (STDOUT, CELL)#
+#2026 06 01 08:42:40.899#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:40.017912] Starting health monitoring of container (STDOUT, CELL)#
+#2026 06 01 08:42:40.899#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:40.165888] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 06 01 08:42:40.899#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-13245#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:40.427545] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 06 01 08:42:51.039#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-12968#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:40.916786] > employee-cap@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 06 01 08:42:51.039#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-12968#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:40.916824] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 06 01 08:42:51.039#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-12968#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:41.228543] {"level":"info","logger":"cds","timestamp":"2026-06-01T08:42:41.227Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"ab91b295-9dd6-405b-87ab-97caf86dfcef","component_name":"employee-cap-srv","component_instance":0,"source_instance":0,"organization_name":"93d540b3trial","organization_id":"659fbb40-4757-4846-ac3b-5a38b9ac5f5d","space_name":"dev","space_id":"4f0c9637-7387-4f6d-819e-749d5e2cd4a0","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 01 08:42:51.039#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-12968#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:41.229112] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 06 01 08:42:51.039#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-12968#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:41.447659] {"level":"info","logger":"cds","timestamp":"2026-06-01T08:42:41.446Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"ab91b295-9dd6-405b-87ab-97caf86dfcef","component_name":"employee-cap-srv","component_instance":0,"source_instance":0,"organization_name":"93d540b3trial","organization_id":"659fbb40-4757-4846-ac3b-5a38b9ac5f5d","space_name":"dev","space_id":"4f0c9637-7387-4f6d-819e-749d5e2cd4a0","msg":"using auth strategy { kind: 'xsuaa' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 01 08:42:51.039#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-12968#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:41.516842] {"level":"info","logger":"cds","timestamp":"2026-06-01T08:42:41.516Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"ab91b295-9dd6-405b-87ab-97caf86dfcef","component_name":"employee-cap-srv","component_instance":0,"source_instance":0,"organization_name":"93d540b3trial","organization_id":"659fbb40-4757-4846-ac3b-5a38b9ac5f5d","space_name":"dev","space_id":"4f0c9637-7387-4f6d-819e-749d5e2cd4a0","msg":"serving EmployeeService {\n  at: [ '/odata/v4/employee' ],\n  decl: 'srv/csn.json:77'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 01 08:42:51.039#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-12968#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:41.523437] {"level":"info","logger":"cds","timestamp":"2026-06-01T08:42:41.523Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"ab91b295-9dd6-405b-87ab-97caf86dfcef","component_name":"employee-cap-srv","component_instance":0,"source_instance":0,"organization_name":"93d540b3trial","organization_id":"659fbb40-4757-4846-ac3b-5a38b9ac5f5d","space_name":"dev","space_id":"4f0c9637-7387-4f6d-819e-749d5e2cd4a0","msg":"server listening on { url: 'http://localhost:8080' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 01 08:42:51.039#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-12968#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:41.525039] {"level":"info","logger":"cds","timestamp":"2026-06-01T08:42:41.524Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"ab91b295-9dd6-405b-87ab-97caf86dfcef","component_name":"employee-cap-srv","component_instance":0,"source_instance":0,"organization_name":"93d540b3trial","organization_id":"659fbb40-4757-4846-ac3b-5a38b9ac5f5d","space_name":"dev","space_id":"4f0c9637-7387-4f6d-819e-749d5e2cd4a0","msg":"server v9.9.1 launched in 595 ms","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 01 08:42:51.039#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-12968#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:43.265935] Container became healthy (STDOUT, CELL)#
+#2026 06 01 08:42:51.039#Z#DEBUG#bf206ecc-5d95-11f1-9626-eeee0a98fe70.employee-cap-srv#flowable-async-job-executor-thread-12968#
+[PollStartAppStatusExecution] ab91b295-9dd6-405b-87ab-97caf86dfcef [2026-06-01T08:42:43.290974] Process became ready with guid ab91b295-9dd6-405b-87ab-97caf86dfcef payload: {"instance"=>"5fdaef96-f1f1-407b-4474-0d6c", "index"=>0, "cell_id"=>"d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0", "ready"=>true, "version"=>"1a96bd69-8dd9-454f-a625-4350bec34760"} (STDOUT, API)#
